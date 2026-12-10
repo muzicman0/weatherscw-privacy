@@ -4,7 +4,7 @@ title: WeatherSCW privacy policy
 
 # WeatherSCW privacy policy
 
-Effective December 10, 2026
+Effective December 10, 2026 (updated for version 0.4.1)
 
 WeatherSCW is a weather app and set of home-screen widgets for Android. It has no accounts, no
 advertising, no analytics, and no crash reporting. The developer does not run a server and never
@@ -16,8 +16,8 @@ To show a forecast, the app asks weather services for it directly over an encryp
 connection:
 
 - **The National Weather Service (weather.gov)** receives the coordinates of a US location to return
-  its forecast and, if you choose to base current conditions on a nearby weather station, that
-  station's recent readings.
+  its forecast and, unless you choose the forecast for current conditions in Settings, recent
+  readings from a nearby weather station.
 - **Open-Meteo (open-meteo.com)** receives the coordinates of a location to return its forecast:
   locations outside the US, days 8 to 16 of the 16-day forecast, and any time the National Weather
   Service is unavailable. When you search for a place, the text you type (a city name, ZIP code, or
