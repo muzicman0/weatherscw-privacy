@@ -4,7 +4,7 @@ title: WeatherSCW privacy policy
 
 # WeatherSCW privacy policy
 
-Effective December 10, 2026 (updated for version 0.4.1)
+Effective December 13, 2026 (updated for version 0.5.0)
 
 WeatherSCW is a weather app and set of home-screen widgets for Android. It has no accounts, no
 advertising, no analytics, and no crash reporting. The developer does not run a server and never
@@ -16,8 +16,8 @@ To show a forecast, the app asks weather services for it directly over an encryp
 connection:
 
 - **The National Weather Service (weather.gov)** receives the coordinates of a US location to return
-  its forecast and, unless you choose the forecast for current conditions in Settings, recent
-  readings from a nearby weather station.
+  its forecast, any weather alerts in effect there, and, unless you choose the forecast for current
+  conditions in Settings, recent readings from a nearby weather station.
 - **Open-Meteo (open-meteo.com)** receives the coordinates of a location to return its forecast:
   locations outside the US, days 8 to 16 of the 16-day forecast, and any time the National Weather
   Service is unavailable. When you search for a place, the text you type (a city name, ZIP code, or
@@ -57,10 +57,19 @@ The app keeps the following in its private storage on your device:
 - places you save, and the most recent current location;
 - your settings, such as units and widget colors;
 - each widget's chosen place;
-- recent forecasts, so widgets and the app work offline (kept for up to seven days).
+- recent forecasts and weather alerts, so widgets and the app work offline (kept for up to seven
+  days);
+- which weather warnings you have already been notified about, until each warning ends.
 
 This data is excluded from Android cloud backup and device transfer. It never leaves your phone
 except as described above, and it is deleted when you clear the app's storage or uninstall it.
+
+## Notifications
+
+If you allow notifications, the app posts one when the National Weather Service issues a warning
+for a place the app or a widget shows. Notifications are created on your phone from the alerts
+described above; no notification service or server is involved. You can turn them off in the app's
+Settings or in Android's settings.
 
 ## Children
 
